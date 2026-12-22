@@ -14,3 +14,10 @@ cpSync(join(rdtBkdSrc, "img", "9-vew-table.png"), join(rdtBkdPublic, "view-table
 const fwdPublic = join(root, "public", "projects", "fwd");
 mkdirSync(fwdPublic, { recursive: true });
 cpSync(join(root, "docs", "projects", "fwd", "img", "fwd.jpg"), join(fwdPublic, "fwd.jpg"));
+
+const rdtLinePublic = join(root, "public", "projects", "rdt-line");
+mkdirSync(rdtLinePublic, { recursive: true });
+cpSync(
+  join(root, "docs", "projects", "rdtline", "image.png"),
+  join(rdtLinePublic, "view.png"),
+);

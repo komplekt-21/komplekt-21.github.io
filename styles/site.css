@@ -1431,7 +1431,7 @@ h1, h2, h3, p {
 }
 
 @media (min-width: 1024px) {
-  .project-page__hero {
+  .project-page__hero:has(.project-page__figure) {
     grid-template-columns: minmax(0, 1fr) minmax(0, 28rem);
     column-gap: var(--space-12);
   }

@@ -21,6 +21,8 @@ export default defineConfig({
         main: resolve("index.html"),
         it: resolve("it.html"),
         rdtBkd: resolve("projects/rdt-bkd.html"),
+        rdtLine: resolve("projects/rdt-line.html"),
+        defektovka: resolve("projects/defektovka.html"),
         fwd: resolve("projects/fwd.html"),
       },
     },

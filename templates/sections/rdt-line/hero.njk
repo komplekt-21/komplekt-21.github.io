@@ -1,0 +1,40 @@
+<section class="page-section" aria-labelledby="project-title">
+  <div class="site-wrap">
+    <div class="project-page__hero">
+      <div>
+        <div class="prose-band">
+          <h1 id="project-title" class="text-section">РДТ-Лайн</h1>
+          <p>
+            Программный комплекс для передвижных дорожных и&nbsp;аэродромных лабораторий.
+          </p>
+          <p>
+            Принимает данные с&nbsp;оборудования, пишет заезд и&nbsp;обрабатывает результаты
+            на&nbsp;компьютере лаборатории. Состав каналов задаётся заводским профилем:
+            датчик пути, GPS или инерциальная система, камеры и&nbsp;измерительные каналы.
+            Все каналы пишутся вместе и&nbsp;привязываются к&nbsp;пройденному пути.
+            После заезда доступны каталог дорог, видео, карта, расчёт геометрии, ровности,
+            колеи, сцепления и&nbsp;дефектов покрытия.
+          </p>
+        </div>
+        {% if not hideContactForm %}
+        <div class="project-page__actions">
+          <button class="btn btn--primary" type="button" data-open-contact>
+            Запросить информацию
+          </button>
+        </div>
+        {% endif %}
+      </div>
+      <figure class="project-page__figure">
+        <img
+          src="/projects/rdt-line/view.png"
+          width="2548"
+          height="1377"
+          alt="Окно программы «РДТ-Лайн»: просмотр заезда с картой, кадрами камер и показаниями GPS"
+        />
+        <figcaption class="project-page__caption">
+          Просмотр заезда: карта, видео и&nbsp;показания в&nbsp;точке
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
