@@ -1,0 +1,21 @@
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{{ title }}</title>
+  <meta name="description" content="{{ description }}" />
+  {% if keywords %}
+  <meta name="keywords" content="{{ keywords }}" />
+  {% endif %}
+  <meta property="og:title" content="{{ ogTitle }}" />
+  <meta property="og:description" content="{{ ogDescription }}" />
+  <meta property="og:site_name" content="Комплект 21" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ru_RU" />
+  {% if yandexVerification %}
+  <meta name="yandex-verification" content="90f5d56d613767e4" />
+  {% endif %}
+  <meta name="theme-color" content="#f4f6f9" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="/styles/app.css" />
+  <link rel="stylesheet" href="/styles/site.css" />
+</head>

@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ru">
+{% include "templates/partials/head.njk" %}
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+
+  {% include "templates/partials/header.njk" %}
+
+  <main id="main"{% if mainClass %} class="{{ mainClass }}"{% endif %}>
+    {% block main %}{% endblock %}
+  </main>
+
+  {% include "templates/partials/footer.njk" %}
+  {% if not hideContactForm %}
+  {% include "templates/partials/contact-dialog.njk" %}
+  {% endif %}
+  {% include "templates/partials/metrika.njk" %}
+  <script type="module" src="/scripts/site.js"></script>
+</body>
+</html>

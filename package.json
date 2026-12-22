@@ -1,0 +1,24 @@
+{
+  "name": "komplekt-21-github",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/copy-legal-pdfs.mjs && node scripts/copy-project-assets.mjs && vite",
+    "build": "node scripts/copy-legal-pdfs.mjs && node scripts/copy-project-assets.mjs && vite build",
+    "preview": "vite preview --outDir githubpages",
+    "fonts": "node scripts/copy-fonts.mjs",
+    "postinstall": "node scripts/copy-fonts.mjs"
+  },
+  "devDependencies": {
+    "@fontsource/golos-text": "^5.2.8",
+    "@fontsource/jetbrains-mono": "^5.2.8",
+    "@fontsource/sofia-sans-extra-condensed": "^5.2.8",
+    "nunjucks": "^3.2.4",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.17",
+    "vite": "^6.3.6"
+  },
+  "dependencies": {
+    "ol": "^10.11.0"
+  }
+}

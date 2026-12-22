@@ -1,0 +1,51 @@
+<section class="page-section" aria-labelledby="project-title">
+  <div class="site-wrap">
+    <div class="project-page__hero">
+      <div>
+        <div class="prose-band">
+          <h1 id="project-title" class="text-section">РДТ&nbsp;БКД</h1>
+          <p>
+            Настольная программа для подготовки отчётности по результатам диагностики
+            автомобильных дорог в&nbsp;рамках национального проекта «Безопасные качественные
+            дороги».
+          </p>
+          <p>
+            Читает файлы обследований с&nbsp;измерительных комплексов, приводит их
+            к&nbsp;структурированному виду, хранит в&nbsp;локальной базе на&nbsp;компьютере
+            оператора и&nbsp;формирует Excel-ведомости по&nbsp;формам приказа Минтранса России
+            от&nbsp;17&nbsp;апреля 2026&nbsp;года №&nbsp;168.
+          </p>
+          <p>
+            Типичный сценарий: оператор загружает файлы лаборатории, проверяет свод
+            по&nbsp;дороге, полосам и&nbsp;участкам и&nbsp;выгружает ведомости для сдачи
+            материалов.
+          </p>
+        </div>
+        <div class="project-page__actions">
+          <a
+            class="btn btn--secondary"
+            href="/projects/rdt-bkd/opisanie-po.pdf"
+            target="_blank"
+            rel="noopener"
+          >
+            Документация
+          </a>
+          {% if not hideContactForm %}
+          <button class="btn btn--primary" type="button" data-open-contact>
+            Запросить информацию
+          </button>
+          {% endif %}
+        </div>
+      </div>
+      <figure class="project-page__figure">
+        <img
+          src="/projects/rdt-bkd/view-table.png"
+          width="1024"
+          height="640"
+          alt="Окно программы «РДТ БКД»: вкладка «Просмотр данных» с таблицей участков дороги"
+        />
+        <figcaption class="project-page__caption">Просмотр данных обследования</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>

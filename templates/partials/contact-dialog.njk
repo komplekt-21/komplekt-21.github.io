@@ -1,0 +1,54 @@
+<dialog class="contact-dialog" id="contact-dialog" aria-labelledby="dialog-title">
+  <form class="contact-dialog__form" id="contact-form" novalidate>
+    <div class="contact-dialog__head">
+      <h2 id="dialog-title">Связаться с&nbsp;нами</h2>
+      <button class="contact-dialog__close" type="button" data-close-contact>
+        Закрыть
+      </button>
+    </div>
+    <p class="contact-dialog__lead">
+      Заявка уйдёт на&nbsp;почту компании прямо с&nbsp;сайта.
+    </p>
+    <p class="form-alert" id="contact-alert" hidden></p>
+    <div class="field">
+      <label for="contact-name">Имя</label>
+      <input id="contact-name" name="name" type="text" autocomplete="name" aria-describedby="contact-name-error" />
+      <p class="field-error" id="contact-name-error" hidden></p>
+    </div>
+    <div class="field">
+      <label for="contact-org">Организация</label>
+      <input id="contact-org" name="organization" type="text" autocomplete="organization" />
+    </div>
+    <div class="field">
+      <label for="contact-phone">Телефон</label>
+      <input id="contact-phone" name="phone" type="tel" autocomplete="tel" aria-describedby="contact-phone-error" />
+      <p class="field-error" id="contact-phone-error" hidden></p>
+    </div>
+    <div class="field">
+      <label for="contact-email">Эл. почта</label>
+      <input id="contact-email" name="email" type="email" autocomplete="email"
+        aria-describedby="contact-email-error" />
+      <p class="field-error" id="contact-email-error" hidden></p>
+    </div>
+    <div class="field">
+      <label for="contact-message">Сообщение</label>
+      <textarea id="contact-message" name="message" aria-describedby="contact-message-error"></textarea>
+      <p class="field-error" id="contact-message-error" hidden></p>
+    </div>
+    <p class="hp-field">
+      <label for="contact-hp">Не заполняйте это поле</label>
+      <input id="contact-hp" name="_hp" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" />
+    </p>
+    <div class="field field--consent">
+      <label class="consent-label" for="contact-consent">
+        <input id="contact-consent" name="privacy_consent" type="checkbox" />
+        <span>
+          Отправляя сообщение, я соглашаюсь с
+          <a href="/privacy-policy.pdf" target="_blank" rel="noopener">Политикой конфиденциальности</a>
+          и полностью принимаю условия.
+        </span>
+      </label>
+    </div>
+    <button class="btn btn--primary contact-dialog__submit" type="submit" disabled>Отправить</button>
+  </form>
+</dialog>

@@ -1,0 +1,68 @@
+<section class="page-section contact-map contact-map--dark" id="kontakty" aria-labelledby="contact-title">
+  <div class="site-wrap">
+    <h2 id="contact-title" class="text-section">Всегда на&nbsp;связи</h2>
+    <div class="contact-map__intro">
+      <p>
+        Мы&nbsp;сопровождаем программные продукты на&nbsp;всех этапах эксплуатации&nbsp;—
+        от&nbsp;внедрения до&nbsp;ежедневной работы пользователей.
+      </p>
+      <p>
+        Специалисты службы технической поддержки оказывают консультации, помогают
+        с&nbsp;настройкой программного обеспечения, обновлениями и&nbsp;решением
+        технических вопросов.
+      </p>
+    </div>
+    <div class="contact-map__layout">
+      <div>
+        {% if not hideContactForm %}
+        <button class="btn btn--primary" type="button" data-open-contact>
+          Связаться с&nbsp;нами
+        </button>
+        {% endif %}
+        <dl class="contact-map__facts">
+          <div>
+            <dt>Почта</dt>
+            <dd>
+              <a href="mailto:komplekt21rus@mail.ru">komplekt21rus@mail.ru</a>
+            </dd>
+          </div>
+          <div>
+            <dt>Телефон</dt>
+            <dd>{% include "templates/partials/phones.njk" %}</dd>
+          </div>
+          <div>
+            <dt>Режим работы</dt>
+            <dd class="mono">Пн–Пт, 07:00–16:00 (МСК)</dd>
+          </div>
+          <div>
+            <dt>Адрес</dt>
+            <dd>410044, Саратовская область, г.&nbsp;Саратов, пр-кт Строителей, д.&nbsp;10А, кабинет&nbsp;216</dd>
+          </div>
+        </dl>
+      </div>
+      <figure>
+        <div class="contact-map__frame contact-map__frame--map">
+          <div
+            id="contact-map"
+            class="contact-map__canvas"
+            role="img"
+            aria-label="Карта проезда к офису на проспекте Строителей"></div>
+          <a
+            class="contact-map__yandex-logo"
+            href="https://yandex.ru/maps/"
+            target="_blank"
+            rel="noopener noreferrer">
+            <img
+              src="/yandex-maps-logo-ru.svg"
+              width="80"
+              height="27"
+              alt="Яндекс Карты" />
+          </a>
+        </div>
+        <figcaption>
+          г.&nbsp;Саратов, пр-кт Строителей, д.&nbsp;10А.
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
