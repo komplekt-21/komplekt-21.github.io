@@ -1,10 +1,11 @@
 <!doctype html>
 <html lang="ru">
 {% include "templates/partials/head.njk" %}
-<body>
+<body{% if page != "home" %} data-intro="short"{% endif %}>
   <a class="skip-link" href="#main">К содержанию</a>
 
   {% include "templates/partials/header.njk" %}
+  {% include "templates/partials/menu-layer.njk" %}
 
   <main id="main"{% if mainClass %} class="{{ mainClass }}"{% endif %}>
     {% block main %}{% endblock %}

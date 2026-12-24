@@ -1,38 +1,32 @@
-<section class="road-hero" aria-labelledby="hero-title">
-  <div class="road-hero__content">
-    <h1 id="hero-title" class="road-hero__title text-hero">
-      <span>Разрабатываем программное обеспечение</span>
-      <span>для цифровой диагностики</span>
-      <span>автомобильных дорог и&nbsp;дорожной инфраструктуры</span>
-    </h1>
-    <div class="road-hero__lane">
-      <p class="road-hero__lead">
-        ООО «Комплект&nbsp;21»&nbsp;— российская ИТ-компания, входящая в&nbsp;группу
-        компаний «РосдорТех». Мы&nbsp;создаём специализированное программное
-        обеспечение для дорожных лабораторий, измерительных комплексов
-        и&nbsp;мобильных систем обследования, помогая автоматизировать сбор,
-        обработку и&nbsp;анализ данных о&nbsp;состоянии автомобильных дорог.
-      </p>
-      <div class="road-hero__actions">
-        {% if not hideContactForm %}
-        <button class="btn btn--inverse" type="button" data-open-contact>
-          Связаться с&nbsp;нами
-        </button>
-        {% endif %}
-        <a class="btn btn--on-dark" href="#produkty">Наши продукты</a>
-      </div>
-    </div>
+<div class="road-field" data-road-field aria-hidden="true">
+  <div class="road-field__scene">
+    <svg viewBox="0 0 1440 810" preserveAspectRatio="xMidYMid slice">
+      <path class="road road--a" pathLength="1" d="M-222.724 504.473C-222.724 504.473 304.862 504.473 749.059 504.473C1193.25 504.473 1176.74 692.755 1668 692.755" />
+      <path class="road road--b" pathLength="1" d="M-222.724 504.473C-222.724 504.473 60.4716 504.473 504.668 504.473C948.864 504.473 1176.74 -52.4742 1668 -52.4742" />
+      <path class="road road--c" pathLength="1" d="M-222.724 504.473C-222.724 504.473 304.862 504.473 749.059 504.473C1193.25 504.473 1176.74 259.574 1668 259.574" />
+      <path class="road road--d" pathLength="1" d="M-223.057 504.476C-223.057 504.476 -299.029 504.476 145.246 504.476C912.887 504.476 657.455 924.491 1668 924.491" />
+    </svg>
   </div>
-  <div class="road-scene" aria-hidden="true">
-    <div class="road-track">
-      <div class="road-tile">
-        <div class="road-tile__dash"></div>
-      </div>
-      <div class="road-tile">
-        <div class="road-tile__dash"></div>
-      </div>
+</div>
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero__copy">
+    <h1 id="hero-title" class="hero__title">
+      <span class="hero__line"><span>Пишем программы</span></span>
+      <span class="hero__line"><span>для цифровой диагностики дорог</span></span>
+      <span class="hero__line"><span>и&nbsp;дорожной инфраструктуры</span></span>
+    </h1>
+    <p class="hero__lead">
+      ООО «Комплект&nbsp;21» помогает дорожным предприятиям
+      и&nbsp;лабораториям быстрее пройти путь от&nbsp;измерений на&nbsp;трассе
+      до&nbsp;обработанных результатов и&nbsp;отчётных материалов.
+    </p>
+    <div class="hero__actions">
+      <a class="action-link action-link--primary" href="#produkty">Наши продукты</a>
+      {% if hideContactForm %}
+      <a class="action-link action-link--quiet" href="#kontakty">Связаться</a>
+      {% else %}
+      <a class="action-link action-link--quiet" href="#kontakty" data-open-contact>Связаться</a>
+      {% endif %}
     </div>
-    <div class="road-edge road-edge--top"></div>
-    <div class="road-edge road-edge--bottom"></div>
   </div>
 </section>

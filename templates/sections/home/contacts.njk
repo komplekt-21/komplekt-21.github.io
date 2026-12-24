@@ -1,38 +1,34 @@
-<section class="page-section contact-map contact-map--dark" id="kontakty" aria-labelledby="contact-title">
+<section class="page-section page-section--ink" id="kontakty" aria-labelledby="contact-title">
   <div class="site-wrap">
-    <h2 id="contact-title" class="text-section">Всегда на&nbsp;связи</h2>
-    <div class="contact-map__intro">
-      <p>
-        Мы&nbsp;сопровождаем программные продукты на&nbsp;всех этапах эксплуатации&nbsp;—
-        от&nbsp;внедрения до&nbsp;ежедневной работы пользователей.
-      </p>
-      <p>
-        Специалисты службы технической поддержки оказывают консультации, помогают
-        с&nbsp;настройкой программного обеспечения, обновлениями и&nbsp;решением
-        технических вопросов.
-      </p>
-    </div>
-    <div class="contact-map__layout">
+    <h2 id="contact-title" class="text-h2">Всегда на&nbsp;связи</h2>
+    <p class="text-lead" style="margin-top:1.25rem;color:#c5c9d0">
+      Мы&nbsp;сопровождаем программные продукты на&nbsp;всех этапах эксплуатации&nbsp;—
+      от&nbsp;внедрения до&nbsp;ежедневной работы пользователей.
+    </p>
+    <p class="text-lead" style="margin-top:1rem;color:#c5c9d0">
+      Специалисты службы технической поддержки оказывают консультации, помогают
+      с&nbsp;настройкой программного обеспечения, обновлениями и&nbsp;решением
+      технических вопросов.
+    </p>
+    <div class="contact-grid">
       <div>
         {% if not hideContactForm %}
-        <button class="btn btn--primary" type="button" data-open-contact>
-          Связаться с&nbsp;нами
-        </button>
+        <a class="action-link" href="#kontakty" data-open-contact>Связаться с&nbsp;нами</a>
         {% endif %}
-        <dl class="contact-map__facts">
+        <dl class="contact-facts">
           <div>
             <dt>Почта</dt>
-            <dd>
-              <a href="mailto:komplekt21rus@mail.ru">komplekt21rus@mail.ru</a>
-            </dd>
+            <dd><a href="mailto:komplekt21rus@mail.ru">komplekt21rus@mail.ru</a></dd>
           </div>
           <div>
             <dt>Телефон</dt>
-            <dd>{% include "templates/partials/phones.njk" %}</dd>
+            <dd class="contact-phones">
+              {% include "templates/partials/phones.njk" %}
+            </dd>
           </div>
           <div>
             <dt>Режим работы</dt>
-            <dd class="mono">Пн–Пт, 07:00–16:00 (МСК)</dd>
+            <dd>Пн–Пт, 07:00–16:00 (МСК)</dd>
           </div>
           <div>
             <dt>Адрес</dt>
@@ -40,7 +36,7 @@
           </div>
         </dl>
       </div>
-      <figure>
+      <div>
         <div class="contact-map__frame contact-map__frame--map">
           <div
             id="contact-map"
@@ -59,10 +55,10 @@
               alt="Яндекс Карты" />
           </a>
         </div>
-        <figcaption>
+        <p class="contact-map__caption">
           г.&nbsp;Саратов, пр-кт Строителей, д.&nbsp;10А.
-        </figcaption>
-      </figure>
+        </p>
+      </div>
     </div>
   </div>
 </section>

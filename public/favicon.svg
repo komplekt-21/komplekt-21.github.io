@@ -1,8 +1,66 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <rect width="32" height="32" fill="#f4f6f9"/>
-  <g transform="translate(16 16) rotate(45)">
-    <rect x="-11" y="-4" width="8" height="8" fill="#9ba8c6"/>
-    <rect x="-3" y="-4" width="8" height="8" fill="#343434"/>
-    <rect x="-3" y="4" width="8" height="8" fill="#3c68c7"/>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="100mm"
+   height="100mm"
+   viewBox="0 0 100 100"
+   version="1.1"
+   id="svg1"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm">
+    <inkscape:page
+       x="0"
+       y="0"
+       width="100"
+       height="100"
+       id="page2"
+       margin="0"
+       bleed="0" />
+  </sodipodi:namedview>
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Слой 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <g
+       id="g3"
+       transform="matrix(1.0417842,-1.0417842,1.0417842,1.0417842,-117.82741,-8.6706475)"
+       style="display:inline">
+      <rect
+         style="fill:#343434;fill-opacity:1;stroke-width:0.264583"
+         id="rect2"
+         width="19.740637"
+         height="19.740637"
+         x="50.973476"
+         y="90.547424" />
+      <rect
+         style="fill:#9ba8c6;fill-opacity:1;stroke-width:0.264583"
+         id="rect2-1"
+         width="19.740637"
+         height="19.740637"
+         x="26.311758"
+         y="90.547424" />
+      <rect
+         style="fill:#3c68c7;fill-opacity:1;stroke-width:0.264583"
+         id="rect2-5"
+         width="19.740637"
+         height="19.740637"
+         x="50.973476"
+         y="115.20313" />
+    </g>
   </g>
 </svg>

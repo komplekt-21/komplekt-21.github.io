@@ -1,18 +1,16 @@
-<section class="page-section page-section--surface" id="obratnaya-svyaz" aria-labelledby="obratnaya-svyaz-title">
+<section class="page-section" id="obratnaya-svyaz" aria-labelledby="obratnaya-svyaz-title">
   <div class="site-wrap">
-    <div class="prose-band">
-      <h2 id="obratnaya-svyaz-title" class="text-section">Обратная связь</h2>
-      <p>
-        По&nbsp;вопросам сотрудничества, внедрения и&nbsp;технической поддержки
-        напишите или позвоните&nbsp;— ответим в&nbsp;рабочее время.
-      </p>
-      {% if not hideContactForm %}
-      <p>
-        <button class="btn btn--primary" type="button" data-open-contact>
-          Связаться с&nbsp;нами
-        </button>
-      </p>
+    <h2 id="obratnaya-svyaz-title" class="text-h2">Обратная связь</h2>
+    <p class="text-lead" style="margin-top:1.25rem">
+      По&nbsp;вопросам сотрудничества, внедрения и&nbsp;технической поддержки
+      напишите или позвоните&nbsp;— ответим в&nbsp;рабочее время.
+    </p>
+    <p style="margin-top:1.75rem">
+      {% if hideContactForm %}
+      <a class="action-link action-link--primary" href="/#kontakty">Связаться с&nbsp;нами</a>
+      {% else %}
+      <a class="action-link action-link--primary" href="#obratnaya-svyaz" data-open-contact>Связаться с&nbsp;нами</a>
       {% endif %}
-    </div>
+    </p>
   </div>
 </section>

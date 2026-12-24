@@ -20,9 +20,8 @@ const OFFICE_ZOOM = 16;
 
 function brandColor() {
   return (
-    getComputedStyle(document.documentElement)
-      .getPropertyValue("--color-brand-500")
-      .trim() || "#3c68c7"
+    getComputedStyle(document.documentElement).getPropertyValue("--accent").trim() ||
+    "#3c68c7"
   );
 }
 
@@ -87,12 +86,29 @@ function createMap(target) {
     }),
   });
 
-  map.once("rendercomplete", () => map.updateSize());
   return map;
+}
+
+function bindMapResize(map, target) {
+  const frame = target.closest(".contact-map__frame") ?? target;
+  const sync = () => {
+    map.updateSize();
+  };
+  sync();
+  requestAnimationFrame(sync);
+  window.setTimeout(sync, 120);
+
+  if ("ResizeObserver" in window) {
+    const observer = new ResizeObserver(sync);
+    observer.observe(frame);
+  } else {
+    window.addEventListener("resize", sync);
+  }
 }
 
 export function initContactMap(target) {
   if (!target || target.dataset.mapReady === "true") return;
   target.dataset.mapReady = "true";
-  createMap(target);
+  const map = createMap(target);
+  bindMapResize(map, target);
 }

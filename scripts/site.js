@@ -1,3 +1,11 @@
+import "./hero-intro.js";
+import "./header.js";
+import "./menu.js";
+import "./logo-marquee.js";
+import "./company-reveal.js";
+import { initStatScroll } from "./stat-scroll.js";
+import { initScrollRevealStagger } from "./scroll-reveal-stagger.js";
+
 const CONSULT_API = "/api/consult";
 const LAST_SUBMIT_KEY = "k21:consult:lastSubmit";
 const LOCAL_COOLDOWN_MS = 60_000;
@@ -15,6 +23,10 @@ const dialog = document.getElementById("contact-dialog");
 const form = document.getElementById("contact-form");
 const consentCheckbox = form?.querySelector("[name='privacy_consent']");
 const submitButton = form?.querySelector("[type='submit']");
+const menuLayer = document.querySelector("[data-menu-layer]");
+const menuToggle = document.querySelector("[data-menu-toggle]");
+
+const motionOk = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 function updateSubmitEnabled() {
   if (!submitButton) return;
@@ -23,11 +35,15 @@ function updateSubmitEnabled() {
 
 consentCheckbox?.addEventListener("change", updateSubmitEnabled);
 updateSubmitEnabled();
-const header = document.querySelector(".site-header");
-const navToggle = document.querySelector(".nav-toggle");
-const nav = document.getElementById("site-nav");
 
-const motionOk = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+function setMenu(open) {
+  if (!menuLayer || !menuToggle) return;
+  menuLayer.classList.toggle("is-open", open);
+  document.body.classList.toggle("menu-open", open);
+  menuToggle.setAttribute("aria-expanded", open ? "true" : "false");
+  menuToggle.textContent = open ? "Закрыть" : "Меню";
+  menuLayer.hidden = !open;
+}
 
 function openDialog() {
   if (!dialog || typeof dialog.showModal !== "function") return;
@@ -47,15 +63,9 @@ function closeDialog() {
   dialog.close();
 }
 
-function setMenu(open) {
-  if (!header || !navToggle) return;
-  header.classList.toggle("is-open", open);
-  navToggle.setAttribute("aria-expanded", open ? "true" : "false");
-  navToggle.setAttribute("aria-label", open ? "Закрыть" : "Меню");
-}
-
 document.querySelectorAll("[data-open-contact]").forEach((trigger) => {
   trigger.addEventListener("click", (event) => {
+    if (!dialog) return;
     event.preventDefault();
     setMenu(false);
     openDialog();
@@ -65,13 +75,6 @@ document.querySelectorAll("[data-open-contact]").forEach((trigger) => {
 document.querySelectorAll("[data-close-contact]").forEach((trigger) => {
   trigger.addEventListener("click", () => closeDialog());
 });
-
-if (navToggle) {
-  navToggle.addEventListener("click", () => {
-    const open = navToggle.getAttribute("aria-expanded") !== "true";
-    setMenu(open);
-  });
-}
 
 if (dialog) {
   dialog.addEventListener("click", (event) => {
@@ -231,26 +234,12 @@ document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
       block: "start",
     });
     history.pushState(null, "", id);
-    if (nav) {
-      nav.querySelectorAll("a").forEach((link) => {
-        link.removeAttribute("aria-current");
-      });
-      if (anchor.closest("#site-nav")) {
-        anchor.setAttribute("aria-current", "true");
-      }
-    }
   });
 });
 
 document.addEventListener("keydown", (event) => {
   if (event.key === "Escape") setMenu(false);
 });
-
-if (!motionOk) {
-  document.querySelectorAll(".road-hero").forEach((hero) => {
-    hero.classList.add("road-hero--static");
-  });
-}
 
 const contactMapEl = document.getElementById("contact-map");
 if (contactMapEl) {
@@ -273,4 +262,15 @@ if (contactMapEl) {
     );
     mapObserver.observe(contactMapEl);
   }
+}
+
+function initScrollAnimations() {
+  initScrollRevealStagger();
+  initStatScroll();
+}
+
+if (document.readyState === "loading") {
+  document.addEventListener("DOMContentLoaded", initScrollAnimations, { once: true });
+} else {
+  initScrollAnimations();
 }

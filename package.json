@@ -11,7 +11,10 @@
   },
   "devDependencies": {
     "@fontsource/golos-text": "^5.2.8",
+    "@fontsource/inter-tight": "^5.3.1",
     "@fontsource/jetbrains-mono": "^5.2.8",
+    "@fontsource/manrope": "^5.3.2",
+    "@fontsource/onest": "^5.3.2",
     "@fontsource/sofia-sans-extra-condensed": "^5.2.8",
     "nunjucks": "^3.2.4",
     "postcss": "^8.5.6",

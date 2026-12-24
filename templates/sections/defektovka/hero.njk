@@ -1,34 +1,32 @@
-<section class="page-section" aria-labelledby="project-title">
-  <div class="site-wrap">
-    <div class="project-page__hero">
-      <div>
-        <div class="prose-band">
-          <h1 id="project-title" class="text-section">
-            Дефектовка.<br />
-            Автоматическое распознавание повреждений покрытия
-          </h1>
-          <p>
-            Оценка состояния покрытий автомобильных дорог и&nbsp;аэродромов
-            с&nbsp;помощью нейросети.
-          </p>
-          <p>
-            Во&nbsp;время заезда камеры передвижной лаборатории RDT-Line сканируют
-            поверхность покрытия. Нейросеть распознаёт продольные и&nbsp;поперечные
-            трещины, сетки трещин, выбоины и&nbsp;участки выкрашивания, объединяет
-            фрагменты одного дефекта на&nbsp;соседних снимках. Специалист проверяет
-            и&nbsp;уточняет разметку. Программа рассчитывает длину и&nbsp;площадь
-            повреждений, формирует ведомости с&nbsp;привязкой к&nbsp;километражу
-            и&nbsp;даёт балльную оценку состояния покрытия по&nbsp;участкам.
-          </p>
-        </div>
-        {% if not hideContactForm %}
-        <div class="project-page__actions">
-          <button class="btn btn--primary" type="button" data-open-contact>
-            Запросить информацию
-          </button>
-        </div>
-        {% endif %}
+<section class="page-section page-intro" aria-labelledby="project-title">
+  <div class="site-wrap project-hero">
+    <div>
+      <h1 id="project-title" class="text-h1">
+        Дефектовка.<br />
+        Автоматическое распознавание повреждений покрытия
+      </h1>
+      <div class="stack-3" style="margin-top:1.25rem">
+        <p class="text-lead">
+          Оценка состояния покрытий автомобильных дорог и&nbsp;аэродромов
+          с&nbsp;помощью нейросети.
+        </p>
+        <p class="measure text-muted">
+          Во&nbsp;время заезда камеры передвижной лаборатории RDT-Line сканируют
+          поверхность покрытия. Нейросеть распознаёт продольные и&nbsp;поперечные
+          трещины, сетки трещин, выбоины и&nbsp;участки выкрашивания, объединяет
+          фрагменты одного дефекта на&nbsp;соседних снимках. Специалист проверяет
+          и&nbsp;уточняет разметку. Программа рассчитывает длину и&nbsp;площадь
+          повреждений, формирует ведомости с&nbsp;привязкой к&nbsp;километражу
+          и&nbsp;даёт балльную оценку состояния покрытия по&nbsp;участкам.
+        </p>
       </div>
+      <p style="margin-top:1.75rem">
+        {% if hideContactForm %}
+        <a class="action-link action-link--primary" href="/#kontakty">Запросить информацию</a>
+        {% else %}
+        <a class="action-link action-link--primary" href="#" data-open-contact>Запросить информацию</a>
+        {% endif %}
+      </p>
     </div>
   </div>
 </section>

@@ -1,8 +1,8 @@
-const SOFIA_PRELOAD_STEMS = [
-  "sofia-sans-extra-condensed-cyrillic-700-normal",
-  "sofia-sans-extra-condensed-latin-700-normal",
-  "sofia-sans-extra-condensed-cyrillic-800-normal",
-  "sofia-sans-extra-condensed-latin-800-normal",
+const ONEST_PRELOAD_STEMS = [
+  "onest-cyrillic-500-normal",
+  "onest-latin-500-normal",
+  "onest-cyrillic-600-normal",
+  "onest-latin-600-normal",
 ];
 
 function withBase(base, path) {
@@ -24,11 +24,11 @@ function preloadHrefForStem(stem, ctx, base) {
   return withBase(base, `fonts/${stem}.woff2`);
 }
 
-function sofiaFontPreloadTags(ctx, base) {
+function onestFontPreloadTags(ctx, base) {
   const hrefs = [];
   const seen = new Set();
 
-  for (const stem of SOFIA_PRELOAD_STEMS) {
+  for (const stem of ONEST_PRELOAD_STEMS) {
     const href = preloadHrefForStem(stem, ctx, base);
     if (!href || seen.has(href)) continue;
     seen.add(href);
@@ -47,14 +47,14 @@ function sofiaFontPreloadTags(ctx, base) {
 export function sofiaFontPreloadPlugin() {
   let base = "/";
   return {
-    name: "sofia-font-preload",
+    name: "onest-font-preload",
     configResolved(config) {
       base = config.base || "/";
     },
     transformIndexHtml: {
       order: "post",
       handler(html, ctx) {
-        const tags = sofiaFontPreloadTags(ctx, base);
+        const tags = onestFontPreloadTags(ctx, base);
         if (!tags) return html;
         return html.replace("</head>", `  ${tags}\n</head>`);
       },

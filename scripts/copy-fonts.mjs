@@ -6,46 +6,14 @@ const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const fontsDir = join(root, "fonts");
 const packages = [
   {
-    pkg: "@fontsource/golos-text",
+    pkg: "@fontsource/onest",
     files: [
-      "golos-text-cyrillic-400-normal.woff2",
-      "golos-text-cyrillic-500-normal.woff2",
-      "golos-text-cyrillic-600-normal.woff2",
-      "golos-text-cyrillic-700-normal.woff2",
-      "golos-text-cyrillic-800-normal.woff2",
-      "golos-text-latin-400-normal.woff2",
-      "golos-text-latin-500-normal.woff2",
-      "golos-text-latin-600-normal.woff2",
-      "golos-text-latin-700-normal.woff2",
-      "golos-text-latin-800-normal.woff2",
-    ],
-  },
-  {
-    pkg: "@fontsource/sofia-sans-extra-condensed",
-    files: [
-      "sofia-sans-extra-condensed-cyrillic-400-normal.woff2",
-      "sofia-sans-extra-condensed-cyrillic-500-normal.woff2",
-      "sofia-sans-extra-condensed-cyrillic-600-normal.woff2",
-      "sofia-sans-extra-condensed-cyrillic-700-normal.woff2",
-      "sofia-sans-extra-condensed-cyrillic-800-normal.woff2",
-      "sofia-sans-extra-condensed-latin-400-normal.woff2",
-      "sofia-sans-extra-condensed-latin-500-normal.woff2",
-      "sofia-sans-extra-condensed-latin-600-normal.woff2",
-      "sofia-sans-extra-condensed-latin-700-normal.woff2",
-      "sofia-sans-extra-condensed-latin-800-normal.woff2",
-    ],
-  },
-  {
-    pkg: "@fontsource/jetbrains-mono",
-    files: [
-      "jetbrains-mono-cyrillic-400-normal.woff2",
-      "jetbrains-mono-cyrillic-500-normal.woff2",
-      "jetbrains-mono-cyrillic-600-normal.woff2",
-      "jetbrains-mono-cyrillic-700-normal.woff2",
-      "jetbrains-mono-latin-400-normal.woff2",
-      "jetbrains-mono-latin-500-normal.woff2",
-      "jetbrains-mono-latin-600-normal.woff2",
-      "jetbrains-mono-latin-700-normal.woff2",
+      "onest-cyrillic-400-normal.woff2",
+      "onest-latin-400-normal.woff2",
+      "onest-cyrillic-500-normal.woff2",
+      "onest-latin-500-normal.woff2",
+      "onest-cyrillic-600-normal.woff2",
+      "onest-latin-600-normal.woff2",
     ],
   },
 ];
