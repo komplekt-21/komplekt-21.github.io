@@ -903,6 +903,11 @@ html.scroll-reveal-armed [data-scroll-reveal-list].is-scroll-reveal-stagger-pend
   gap: 2.5rem;
 }
 
+.contact-grid > * {
+  min-width: 0;
+  max-width: 100%;
+}
+
 .contact-facts {
   margin: 1.5rem 0 0;
 }
@@ -941,6 +946,8 @@ html.scroll-reveal-armed [data-scroll-reveal-list].is-scroll-reveal-stagger-pend
   border: 1px solid #2c3138;
   overflow: hidden;
   position: relative;
+  max-width: 100%;
+  min-width: 0;
 }
 
 .map-stub {
@@ -956,6 +963,9 @@ html.scroll-reveal-armed [data-scroll-reveal-list].is-scroll-reveal-stagger-pend
   grid-template: minmax(0, 1fr) / minmax(0, 1fr);
   aspect-ratio: 640 / 440;
   width: 100%;
+  max-width: 100%;
+  /* Shared min-height would otherwise widen this box through aspect-ratio. */
+  min-height: 0;
 }
 
 .contact-map__canvas {
@@ -965,6 +975,8 @@ html.scroll-reveal-armed [data-scroll-reveal-list].is-scroll-reveal-stagger-pend
   height: 100%;
   min-width: 0;
   min-height: 0;
+  max-width: 100%;
+  overflow: hidden;
 }
 
 .contact-map__canvas .ol-viewport,
@@ -1367,6 +1379,12 @@ html.scroll-reveal-armed [data-scroll-reveal-list].is-scroll-reveal-stagger-pend
   .site-footer__grid,
   .scale-row {
     grid-template-columns: 1fr;
+  }
+
+  .contact-map__frame--map {
+    aspect-ratio: auto;
+    height: 18rem;
+    min-height: 18rem;
   }
 
 }
