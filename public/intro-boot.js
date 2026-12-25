@@ -23,7 +23,8 @@
       window.requestAnimationFrame(clearIfScrolled);
     });
     window.setTimeout(function () {
-      root.classList.remove("intro-pending");
-    }, 3600);
+      root.classList.remove("intro-pending", "company-reveal-pending");
+      root.classList.add("intro-done");
+    }, window.matchMedia("(max-width: 860px)").matches ? 2000 : 3600);
   }
 })();

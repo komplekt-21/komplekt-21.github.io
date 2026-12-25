@@ -39,6 +39,13 @@
     { passive: true }
   );
 
+  var narrow = window.matchMedia("(max-width: 860px)");
+
+  function fullIntroMs() {
+    // На узком экране дороги скрыты: последняя анимация героя — подчёркивание 1380+400 ms.
+    return narrow.matches ? 1800 : 3100;
+  }
+
   function start() {
     if (done || scrolledAway()) {
       finish();
@@ -46,7 +53,7 @@
     }
     var short = document.body.dataset.intro === "short";
     root.classList.add(short ? "intro-play--short" : "intro-play");
-    window.setTimeout(finish, short ? 700 : 3100);
+    window.setTimeout(finish, short ? 700 : fullIntroMs());
   }
 
   window.requestAnimationFrame(function () {

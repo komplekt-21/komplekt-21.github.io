@@ -5,8 +5,12 @@
   var field = document.querySelector("[data-road-field]");
   var scene = field && field.querySelector(".road-field__scene");
 
-  if (!section || !body || !scene) {
+  function releaseRevealPending() {
     root.classList.remove("company-reveal-pending");
+  }
+
+  if (!section || !body || !scene) {
+    releaseRevealPending();
     return;
   }
 
@@ -117,5 +121,19 @@
   window.addEventListener("pageshow", snap);
 
   setup();
-  root.classList.remove("company-reveal-pending");
+
+  function tryReleaseRevealPending() {
+    if (!narrow.matches || root.classList.contains("intro-done")) {
+      releaseRevealPending();
+      return true;
+    }
+    return false;
+  }
+
+  if (!tryReleaseRevealPending()) {
+    var introObserver = new MutationObserver(function () {
+      if (tryReleaseRevealPending()) introObserver.disconnect();
+    });
+    introObserver.observe(root, { attributes: true, attributeFilter: ["class"] });
+  }
 })();

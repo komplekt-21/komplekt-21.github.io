@@ -1355,6 +1355,16 @@ html.scroll-reveal-armed [data-scroll-reveal-list].is-scroll-reveal-stagger-pend
     padding-top: calc(var(--header) + 1rem);
   }
 
+  html:not(.intro-done) main:has(.hero) .kompaniya-body {
+    opacity: 0;
+    transform: translate3d(0, 2.5rem, 0);
+    pointer-events: none;
+  }
+
+  html.intro-done main:has(.hero) .kompaniya-body {
+    animation: fade-up 550ms var(--ease) both;
+  }
+
   .road-field {
     display: none;
   }
@@ -1474,6 +1484,16 @@ html.scroll-reveal-armed [data-scroll-reveal-list].is-scroll-reveal-stagger-pend
 
   html.company-reveal-pending .kompaniya-body {
     opacity: 1;
+  }
+
+  html:not(.intro-done) main:has(.hero) .kompaniya-body {
+    opacity: 1;
+    transform: none;
+    pointer-events: auto;
+  }
+
+  html.intro-done main:has(.hero) .kompaniya-body {
+    animation: none;
   }
 
   .logo-wall__viewport {
