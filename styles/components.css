@@ -264,7 +264,8 @@ main:has(.road-field) {
 
 .road-field__scene {
   position: absolute;
-  top: 2svh;
+  /* Ниже 900px пучок опускается, чтобы не заходить на текст героя */
+  top: max(2svh, 900px - 100svh);
   left: 0;
   right: 0;
   height: calc(130svh);
